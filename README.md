@@ -4,10 +4,14 @@
 
 # TextEdit MCP
 
-[![Licence: MIT](https://img.shields.io/github/license/M-Pineapple/TextEdit-MCP)](LICENSE)
-[![Swift](https://img.shields.io/badge/Swift-5.9-F05138?logo=swift&logoColor=white)](https://www.swift.org)
-[![Stars](https://img.shields.io/github/stars/M-Pineapple/TextEdit-MCP)](https://github.com/M-Pineapple/TextEdit-MCP/stargazers)
+[![Release](https://img.shields.io/github/v/release/M-Pineapple/TextEdit-MCP)](https://github.com/M-Pineapple/TextEdit-MCP/releases/latest)
 [![M-Pineapple/TextEdit-MCP MCP server](https://glama.ai/mcp/servers/M-Pineapple/TextEdit-MCP/badges/score.svg)](https://glama.ai/mcp/servers/M-Pineapple/TextEdit-MCP)
+[![CI](https://img.shields.io/github/actions/workflow/status/M-Pineapple/TextEdit-MCP/ci.yml?label=CI)](https://github.com/M-Pineapple/TextEdit-MCP/actions/workflows/ci.yml)
+[![macOS 12+](https://img.shields.io/badge/macOS-12%2B-000000?logo=apple&logoColor=white)](https://developer.apple.com/macos/)
+[![Swift](https://img.shields.io/badge/Swift-5.9-F05138?logo=swift&logoColor=white)](https://www.swift.org)
+[![Licence: MIT](https://img.shields.io/github/license/M-Pineapple/TextEdit-MCP)](LICENSE)
+[![Stars](https://img.shields.io/github/stars/M-Pineapple/TextEdit-MCP)](https://github.com/M-Pineapple/TextEdit-MCP/stargazers)
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/M-Pineapple/TextEdit-MCP)
 
 **Ask your AI (Claude, ChatGPT, Cursor or any MCP client) for a formatted document. Open a real RTF in TextEdit.**
 
