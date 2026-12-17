@@ -262,7 +262,7 @@ Other MCP servers in this portfolio:
 
 ## Licence
 
-MIT Licence. See [LICENSE](LICENSE) for details.
+MIT Licence. See [LICENSE](LICENSE) for details. Provided "as is", without warranty or support obligation. Report security issues privately via [SECURITY.md](SECURITY.md).
 
 ## Acknowledgments
 
